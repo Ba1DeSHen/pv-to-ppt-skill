@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Tooling / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Outputs and temporary working files
+out/
+output/
+outputs/
+work/
+tmp/
+temp/
+preview/
+previews/
+qa/
+*_qa/
+*_preview/
+contact_sheets/
+*.pptx
+*.ppt
+*.ppsx
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+*.tif
+*.tiff
+*.pdf
+*.log
+
+# Large media caches
+cache/
+.cache/
+assets/cache/
+frames/
+!docs/**/*.png
+!docs/**/*.jpg
+!assets/demo/**/*.png
+!assets/demo/**/*.jpg
